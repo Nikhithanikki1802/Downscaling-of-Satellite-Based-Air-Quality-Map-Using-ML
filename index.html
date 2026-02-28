@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downscaling Of Satellite Based Air Quality Map Using ML</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-image: url('https://www.shutterstock.com/image-photo/air-pollution-chemical-industry-on-600nw-2471011119.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #0d0c0c;
+            font-family: Arial, sans-serif;
+        }
+        .main-container {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 800px;
+            margin: 50px auto;
+        }
+        header h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .boxes-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .box {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        .image-box, .result-image-box {
+            height: 200px;
+            border: 2px dashed #8b8f90;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Heading -->
+        <header>
+            <h1>Downscaling Of Satellite Based Air Quality Map Using ML</h1>
+        </header>
+
+        <!-- Container for the input and output sections -->
+        <div class="boxes-container">
+            <!-- Input Box -->
+            <div class="box" id="inputBox">
+                <h2>Upload Air Pollution Image</h2>
+                <input type="file" id="fileInput" accept="image/*" onchange="loadImage()">
+                <div id="inputImageBox" class="image-box"></div>
+            </div>
+
+            <!-- Output Box -->
+            <div class="box" id="outputBox">
+                <h2>Air Pollution Analysis</h2>
+                <div id="outputResults">
+                    <p><strong>Water Air Pollution: </strong>0%</p>
+                    <p><strong>Good Air Pollution: </strong>0%</p>
+                    <p><strong>Bad Air Pollution: </strong>0%</p>
+                    <p><strong>Future Air Pollution Prediction: </strong>0%</p>
+                </div>
+                <div id="imageResultBox" class="result-image-box"></div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Created by: Nikhitha | Machine Learning Air Quality Prediction</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

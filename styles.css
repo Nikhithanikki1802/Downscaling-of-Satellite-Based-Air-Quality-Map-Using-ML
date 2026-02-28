@@ -1,0 +1,89 @@
+/* General page styling */
+body {
+    background-color: mediumvioletred;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    border: 5px solid black; /* Black border around the entire page */
+    box-sizing: border-box;
+}
+
+/* Header styling */
+header {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #f0f0f0;
+    border-bottom: 2px solid black;
+}
+
+h1 {
+    color: green;
+    font-size: 16px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* Container for the input and output sections */
+.boxes-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Styling for the input and output boxes */
+.box {
+    border: 1px solid black;
+    padding: 20px;
+    width: 45%;
+    height: auto;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* Input and file input styling */
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Styling for the image box */
+#inputImageBox img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Output Results */
+#outputResults {
+    background-color: #f9f9f9;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* Result image box */
+.result-image-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-top: 2px solid black;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
